@@ -1,0 +1,6 @@
+# question|answer
+What planet is known as the Red Planet?|Mars
+What is the chemical symbol for gold?|Au
+What is the powerhouse of the cell?|The mitochondria
+How many bones are in the adult human body?|206
+What gas do plants absorb from the atmosphere?|Carbon dioxide

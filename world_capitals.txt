@@ -1,0 +1,6 @@
+# question|answer
+What is the capital of Australia?|Canberra
+What is the capital of Canada?|Ottawa
+What is the capital of Brazil?|Brasília
+What is the capital of Japan?|Tokyo
+What is the capital of Egypt?|Cairo
